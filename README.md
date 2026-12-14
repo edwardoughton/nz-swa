@@ -3,8 +3,7 @@
 This repository contains the code and supporting materials used in the academic study:
 
 **Oughton, E.J., Renton, A., Mac Manus, D., Bor, D., & Rodger, C.J. (2025)**  
-*Assessing the economic benefits of space weather mitigation investment decisions: Evidence from Aotearoa New Zealand*  
-[arXiv:2507.12495](https://arxiv.org/abs/2507.12495)
+*Assessing the Economic Benefits of Space Weather Mitigation Investment Decisions: Evidence From Aotearoa New Zealand.* Space Weather 24, e2025SW004919.[https://doi.org/10.1029/2025SW004919](https://doi.org/10.1029/2025SW004919) 
 
 The project develops an integrated **physics–engineering–economic modelling framework** to estimate the direct and indirect macroeconomic impacts of extreme space weather events on New Zealand’s electricity transmission system and broader economy, with a particular focus on the value of mitigation investments.
 
